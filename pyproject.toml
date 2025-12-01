@@ -1,0 +1,20 @@
+[project]
+name = "agentic_ai_app"
+version = "1.0"
+description = "Capstone project"
+authors = [
+    {name = "avenkatesan83",email = "arukalaimuthu44@gmail.com"}
+]
+readme = "README.md"
+requires-python = "~3.14"
+dependencies = [
+    "google-genai (>=1.52.0,<2.0.0)",
+    "google-adk (>=1.19.0,<2.0.0)"
+]
+
+[tool.poetry]
+package-mode = false  # <-- ADD OR CHANGE THIS LINE
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
